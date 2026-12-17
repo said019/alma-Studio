@@ -33,7 +33,8 @@ describe("contacto", () => {
     renderPage(<Contact />, "/");
     expect(screen.getByText("Cuauhtémoc #68, Del Carmen")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Cómo llegar/ })).toHaveAttribute("href", "https://maps.app.goo.gl/6KvMNWPZk35siB4fA");
-    expect(screen.getByText(/Lun–vie: 6–10 am y 5–8 pm/)).toBeInTheDocument();
+    expect(screen.getByText("Lunes a viernes").parentElement).toHaveTextContent("7 AM a 12 PM y 5 PM a 9 PM");
+    expect(screen.getByText("Sábado y domingo").parentElement).toHaveTextContent("8 AM a 12 PM");
     expect(screen.getByRole("link", { name: /@hive\.pilates/ })).toHaveAttribute("href", "https://www.instagram.com/hive.pilates");
     expect(screen.getByRole("link", { name: /Ver política/ })).toHaveAttribute("href", "/legal/cancelacion");
     expect(screen.getByRole("link", { name: /WhatsApp/ })).toHaveAttribute("href", "https://wa.me/525559449611?text=Hola%2C%20quiero%20conocer%20HIVE.");

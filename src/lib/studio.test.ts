@@ -12,7 +12,7 @@ describe("datos del estudio (HIVE)", () => {
     expect(STUDIO.address).toBe("Cuauhtémoc #68, Del Carmen, Coyoacán, C.P. 04100, CDMX");
     expect(STUDIO.mapsUrl).toBe("https://maps.app.goo.gl/6KvMNWPZk35siB4fA");
     expect(STUDIO.instagram).toBe("hive.pilates");
-    expect(STUDIO.hours).toContain("Lun–vie: 6–10 am y 5–8 pm");
+    expect(STUDIO.hours).toContain("Lunes a viernes: 7 AM a 12 PM y 5 PM a 9 PM");
     expect(instagramUrl).toBe("https://www.instagram.com/hive.pilates");
   });
   it("usa el WhatsApp confirmado por HIVE", () => {

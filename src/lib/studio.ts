@@ -11,8 +11,7 @@ export const STUDIO = {
   // Correo para solicitudes de privacidad (derechos ARCO). PENDIENTE: el dueño
   // no ha dado uno; mientras sea null, el aviso remite a recepción.
   privacyEmail: null as string | null,
-  hours: "Lun–vie: 6–10 am y 5–8 pm · Sáb: 8 am–12 pm · Dom: 8–11 am",
-  specialHours: "Lun–vie: 11 am–4 pm",
+  hours: "Lunes a viernes: 7 AM a 12 PM y 5 PM a 9 PM · Sábado y domingo: 8 AM a 12 PM",
   bank: "Mercado Pago",
   clabe: "722969020124160665",
   annualPaymentPromoUrl: "https://mpago.la/1HWyxU1",

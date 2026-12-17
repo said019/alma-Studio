@@ -26,7 +26,7 @@ describe("Términos y condiciones de HIVE (punto 7)", () => {
     expect(screen.getByRole("link", { name: "HIVE Pilates Studio" })).toHaveAttribute("href", "/");
     expect(screen.getByText("© 2026 HIVE Pilates Studio")).toBeInTheDocument();
     expect(screen.queryByText(/Email:/)).toBeNull();
-    expect(screen.getByText("Lun–vie: 6–10 am y 5–8 pm", { exact: false })).toBeInTheDocument();
+    expect(screen.getByText("Lunes a viernes: 7 AM a 12 PM y 5 PM a 9 PM", { exact: false })).toBeInTheDocument();
   });
 
   it("ya no queda nada de Alma en Términos ni en el layout legal", () => {

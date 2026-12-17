@@ -27,9 +27,16 @@ export function Contact() {
           <div>
             <p className="mb-4 text-xs font-bold uppercase tracking-[0.15em] text-accent">Horarios del estudio · CDMX</p>
             <ul className="divide-y divide-line border-y border-line">
-              {STUDIO.hours.split(" · ").map(hours => <li key={hours} className="py-4 text-sm font-semibold text-ink">{hours}</li>)}
+              {STUDIO.hours.split(" · ").map(hours => {
+                const [days, times] = hours.split(": ");
+                return (
+                  <li key={days} className="py-4 text-sm">
+                    <strong className="block font-semibold text-ink">{days}</strong>
+                    <span className="mt-1 block text-ink-muted">{times}</span>
+                  </li>
+                );
+              })}
             </ul>
-            <p className="mt-4 text-sm leading-relaxed text-ink-muted">Horario especial: {STUDIO.specialHours}.</p>
           </div>
         </div>
         <div className="mt-12 flex flex-wrap items-center justify-between gap-5 border-t border-line pt-6">
