@@ -34,6 +34,7 @@ describe("contacto", () => {
     expect(screen.getByText("Cuauhtémoc #68, Del Carmen")).toBeInTheDocument();
     expect(screen.getByRole("link", { name: /Cómo llegar/ })).toHaveAttribute("href", "https://maps.app.goo.gl/6KvMNWPZk35siB4fA");
     expect(screen.getByText("Lunes a viernes").parentElement).toHaveTextContent("7 AM a 12 PM y 5 PM a 9 PM");
+    expect(screen.getByText("Horario especial").parentElement).toHaveTextContent("Lunes a viernes de 12 PM a 4 PM");
     expect(screen.getByText("Sábado y domingo").parentElement).toHaveTextContent("8 AM a 12 PM");
     expect(screen.getByRole("link", { name: /@hive\.pilates/ })).toHaveAttribute("href", "https://www.instagram.com/hive.pilates");
     expect(screen.getByRole("link", { name: /Ver política/ })).toHaveAttribute("href", "/legal/cancelacion");

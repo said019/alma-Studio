@@ -12,6 +12,7 @@ export const STUDIO = {
   // no ha dado uno; mientras sea null, el aviso remite a recepción.
   privacyEmail: null as string | null,
   hours: "Lunes a viernes: 7 AM a 12 PM y 5 PM a 9 PM · Sábado y domingo: 8 AM a 12 PM",
+  specialHours: "Lunes a viernes de 12 PM a 4 PM",
   bank: "Mercado Pago",
   clabe: "722969020124160665",
   annualPaymentPromoUrl: "https://mpago.la/1HWyxU1",

@@ -36,6 +36,10 @@ export function Contact() {
                   </li>
                 );
               })}
+              <li className="py-4 text-sm">
+                <strong className="block font-semibold text-ink">Horario especial</strong>
+                <span className="mt-1 block text-ink-muted">{STUDIO.specialHours}</span>
+              </li>
             </ul>
           </div>
         </div>
