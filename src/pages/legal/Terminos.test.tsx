@@ -13,11 +13,12 @@ const montar = () => render(<MemoryRouter><Terminos /></MemoryRouter>);
 describe("Términos y condiciones de HIVE (punto 7)", () => {
   it("son de HIVE en Coyoacán, con su fecha, y remiten a la política de cancelación y al aviso", () => {
     montar();
-    expect(screen.getByText(/Última actualización: 1 de octubre de 2026/)).toBeInTheDocument();
+    expect(screen.getByText(/Última actualización: 23 de diciembre de 2026/)).toBeInTheDocument();
     expect(screen.getAllByText(/Cuauhtémoc #68, Del Carmen, Coyoacán/).length).toBeGreaterThan(0);
     const cancelacion = screen.getAllByRole("link", { name: "Política de cancelación" });
     expect(cancelacion.some((a) => a.getAttribute("href") === "/legal/cancelacion")).toBe(true);
     expect(screen.getAllByRole("link", { name: "Aviso de privacidad" }).some((a) => a.getAttribute("href") === "/legal/privacidad")).toBe(true);
+    expect(screen.getByText("Las personas menores de 12 años no pueden ingresar al estudio.")).toBeInTheDocument();
     expect(screen.getByText(/Las reservas desde la app cierran 2 horas antes/)).toBeInTheDocument();
   });
 

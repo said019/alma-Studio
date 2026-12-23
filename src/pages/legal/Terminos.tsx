@@ -8,7 +8,7 @@ import LegalLayout, { LegalContact, LegalH2, LegalUpdated } from "./LegalLayout"
 // Texto versionado en el código: el de policies_settings ya no se muestra. Las
 // reglas de cancelación viven en /legal/cancelacion (una sola política).
 // PENDIENTE: revisión de un abogado antes de darlo por definitivo.
-export const TERMINOS_ACTUALIZADOS = "1 de octubre de 2026";
+export const TERMINOS_ACTUALIZADOS = "23 de diciembre de 2026";
 
 const fuerte = "font-semibold";
 const liga = "font-medium underline underline-offset-2";
@@ -67,8 +67,9 @@ const Terminos = () => (
         <Link to="/legal/cancelacion" className={liga} style={{ color: COLOR.ink }}>Política de cancelación</Link>. Es la misma que ves en la app al reservar y al cancelar.
       </p>
 
-      <LegalH2>6. Puntualidad</LegalH2>
+      <LegalH2>6. Ingreso al estudio y puntualidad</LegalH2>
       <ul className="list-disc pl-6 space-y-2">
+        <li>Las personas menores de 12 años no pueden ingresar al estudio.</li>
         <li>Llega 10 minutos antes de tu clase.</li>
         <li>La puerta se cierra 5 minutos después del inicio de la clase, por seguridad y por respeto al grupo. Después de ese plazo no se permite el acceso. Esa clase cuenta como usada.</li>
       </ul>
