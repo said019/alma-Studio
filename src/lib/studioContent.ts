@@ -122,6 +122,7 @@ export const STUDIO_RULES = [
   "Respeto y convivencia. Mantengamos en todo momento una actitud de respeto hacia nuestros coaches, staff y demás asistentes.",
   "Cuidado del equipo. Utiliza el equipo de manera adecuada y responsable, siguiendo las indicaciones de nuestros coaches.",
   "Limpieza del espacio. Al finalizar tu clase, limpia y deja ordenado tu espacio para el siguiente grupo.",
+  "Ingreso al estudio. Las personas menores de 12 años no pueden ingresar al estudio.",
   "Puntualidad. Te recomendamos llegar con al menos 10 minutos de anticipación para prepararte y realizar tu registro. Después de 5 minutos del inicio de la clase, el acceso permanecerá cerrado.",
   "Objetos personales. Te recomendamos mantener tus objetos personales en los espacios destinados para ello. HIVE Pilates Studio no se hace responsable por objetos de valor extraviados dentro de las instalaciones."
 ] as const;
